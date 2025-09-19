@@ -51,7 +51,7 @@ classifiers = [
 ]
 
 install_requires = [
-    'mosaicml[libcloud,wandb,oci,gcs,mlflow]>=0.32.1,<0.33',
+    'mosaicml[libcloud,wandb,oci,gcs,mlflow] @ git+https://github.com/Helios113/composer.git@local',
     'mlflow>=2.14.1,<3.0',
     'accelerate>=0.25,<1.9',  # for HF inference `device_map`
     'transformers>=v4.51.0,<4.52',
